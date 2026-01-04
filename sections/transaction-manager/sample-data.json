@@ -1,0 +1,287 @@
+{
+  "summary": {
+    "todayVolume": 4250.00,
+    "todayCount": 12,
+    "pendingCount": 3,
+    "pendingVolume": 850.00,
+    "completedCount": 8,
+    "completedVolume": 3200.00,
+    "failedCount": 1,
+    "disputedCount": 1,
+    "comparedToYesterday": {
+      "volumeChange": 15.5,
+      "countChange": 8.3
+    }
+  },
+  "transactions": [
+    {
+      "id": "txn-001",
+      "userId": "user-001",
+      "paymentMethodId": "wise",
+      "paymentMethodName": "Wise",
+      "amount": 450.00,
+      "currency": "USD",
+      "status": "completed",
+      "externalId": "wise_tx_abc123",
+      "customerName": "Sarah Chen",
+      "customerEmail": "sarah@example.com",
+      "description": "Logo Design Package",
+      "metadata": {
+        "invoiceNumber": "INV-2026-001",
+        "projectId": "proj-logo-redesign"
+      },
+      "processingFees": 4.50,
+      "netAmount": 445.50,
+      "initiatedAt": "2026-01-02T10:15:00Z",
+      "completedAt": "2026-01-02T10:16:30Z"
+    },
+    {
+      "id": "txn-002",
+      "userId": "user-001",
+      "paymentMethodId": "crypto",
+      "paymentMethodName": "Coinbase Commerce",
+      "amount": 1200.00,
+      "currency": "USD",
+      "status": "completed",
+      "externalId": "coinbase_8f9a2b",
+      "customerName": "Marcus Johnson",
+      "customerEmail": "marcus@techstartup.io",
+      "description": "Monthly Consulting Retainer",
+      "metadata": {
+        "invoiceNumber": "INV-2026-002",
+        "period": "January 2026"
+      },
+      "processingFees": 12.00,
+      "netAmount": 1188.00,
+      "initiatedAt": "2026-01-02T09:30:00Z",
+      "completedAt": "2026-01-02T09:45:00Z"
+    },
+    {
+      "id": "txn-003",
+      "userId": "user-001",
+      "paymentMethodId": "ach",
+      "paymentMethodName": "ACH Transfer",
+      "amount": 2500.00,
+      "currency": "USD",
+      "status": "pending",
+      "externalId": "ach_pnd_xyz789",
+      "customerName": "Bright Ideas Co.",
+      "customerEmail": "accounts@brightideas.com",
+      "description": "Website Development - Phase 1",
+      "metadata": {
+        "invoiceNumber": "INV-2026-003",
+        "projectId": "proj-website-v2"
+      },
+      "processingFees": 2.50,
+      "netAmount": 2497.50,
+      "initiatedAt": "2026-01-02T08:00:00Z"
+    },
+    {
+      "id": "txn-004",
+      "userId": "user-001",
+      "paymentMethodId": "wise",
+      "paymentMethodName": "Wise",
+      "amount": 175.00,
+      "currency": "USD",
+      "status": "disputed",
+      "externalId": "wise_tx_def456",
+      "customerName": "Alex Rivera",
+      "customerEmail": "alex@freelancer.net",
+      "description": "Brand Guidelines Document",
+      "metadata": {
+        "invoiceNumber": "INV-2025-089"
+      },
+      "processingFees": 1.75,
+      "netAmount": 173.25,
+      "initiatedAt": "2025-12-28T14:20:00Z",
+      "completedAt": "2025-12-28T14:22:00Z"
+    },
+    {
+      "id": "txn-005",
+      "userId": "user-001",
+      "paymentMethodId": "crypto",
+      "paymentMethodName": "Coinbase Commerce",
+      "amount": 89.99,
+      "currency": "USD",
+      "status": "failed",
+      "externalId": "coinbase_failed_001",
+      "customerName": "Jordan Lee",
+      "customerEmail": "jordan@designer.co",
+      "description": "Template License",
+      "processingFees": 0,
+      "netAmount": 0,
+      "initiatedAt": "2026-01-02T11:30:00Z",
+      "failureReason": "Insufficient funds in customer wallet"
+    },
+    {
+      "id": "txn-006",
+      "userId": "user-001",
+      "paymentMethodId": "wise",
+      "paymentMethodName": "Wise",
+      "amount": 320.00,
+      "currency": "USD",
+      "status": "refunded",
+      "externalId": "wise_tx_ghi789",
+      "customerName": "Creative Studio LLC",
+      "customerEmail": "billing@creativestudio.com",
+      "description": "Social Media Kit - Cancelled",
+      "metadata": {
+        "invoiceNumber": "INV-2025-092",
+        "refundReason": "Project cancelled by client"
+      },
+      "processingFees": 3.20,
+      "netAmount": -3.20,
+      "initiatedAt": "2025-12-30T09:00:00Z",
+      "completedAt": "2025-12-30T09:02:00Z"
+    },
+    {
+      "id": "txn-007",
+      "userId": "user-001",
+      "paymentMethodId": "ach",
+      "paymentMethodName": "ACH Transfer",
+      "amount": 150.00,
+      "currency": "USD",
+      "status": "pending",
+      "externalId": "ach_pnd_abc123",
+      "customerName": "Nina Patel",
+      "customerEmail": "nina@startup.io",
+      "description": "Icon Set License",
+      "processingFees": 0.25,
+      "netAmount": 149.75,
+      "initiatedAt": "2026-01-02T12:00:00Z"
+    },
+    {
+      "id": "txn-008",
+      "userId": "user-001",
+      "paymentMethodId": "wise",
+      "paymentMethodName": "Wise",
+      "amount": 550.00,
+      "currency": "USD",
+      "status": "completed",
+      "externalId": "wise_tx_jkl012",
+      "customerName": "TechForward Inc.",
+      "customerEmail": "payments@techforward.com",
+      "description": "UI/UX Consultation - 5 hours",
+      "metadata": {
+        "invoiceNumber": "INV-2026-004",
+        "hours": "5",
+        "rate": "110"
+      },
+      "processingFees": 5.50,
+      "netAmount": 544.50,
+      "initiatedAt": "2026-01-01T16:00:00Z",
+      "completedAt": "2026-01-01T16:02:00Z"
+    }
+  ],
+  "dispute": {
+    "id": "disp-001",
+    "transactionId": "txn-004",
+    "status": "evidence_requested",
+    "reason": "Customer claims service was not delivered as described",
+    "amount": 175.00,
+    "evidenceDeadline": "2026-01-10T23:59:59Z",
+    "submittedEvidence": [],
+    "notes": [
+      {
+        "id": "note-001",
+        "content": "Customer contacted on Dec 29, no response yet",
+        "createdAt": "2025-12-29T10:00:00Z",
+        "createdBy": "user-001"
+      }
+    ],
+    "openedAt": "2025-12-28T18:00:00Z"
+  },
+  "methodHealth": [
+    {
+      "paymentMethodId": "wise",
+      "paymentMethodName": "Wise",
+      "status": "healthy",
+      "lastTransactionAt": "2026-01-02T10:16:30Z",
+      "last24hSuccessRate": 100,
+      "last24hTransactionCount": 4,
+      "last24hFailureCount": 0,
+      "lastCheckedAt": "2026-01-02T12:30:00Z"
+    },
+    {
+      "paymentMethodId": "crypto",
+      "paymentMethodName": "Coinbase Commerce",
+      "status": "degraded",
+      "lastTransactionAt": "2026-01-02T09:45:00Z",
+      "last24hSuccessRate": 66.7,
+      "last24hTransactionCount": 3,
+      "last24hFailureCount": 1,
+      "errorMessage": "1 transaction failed due to customer wallet issue",
+      "lastCheckedAt": "2026-01-02T12:30:00Z"
+    },
+    {
+      "paymentMethodId": "ach",
+      "paymentMethodName": "ACH Transfer",
+      "status": "healthy",
+      "lastTransactionAt": "2026-01-02T12:00:00Z",
+      "last24hSuccessRate": 100,
+      "last24hTransactionCount": 2,
+      "last24hFailureCount": 0,
+      "lastCheckedAt": "2026-01-02T12:30:00Z"
+    }
+  ],
+  "timeline": {
+    "txn-004": [
+      {
+        "id": "evt-001",
+        "type": "status_change",
+        "description": "Transaction initiated",
+        "timestamp": "2025-12-28T14:20:00Z"
+      },
+      {
+        "id": "evt-002",
+        "type": "status_change",
+        "description": "Payment completed",
+        "timestamp": "2025-12-28T14:22:00Z",
+        "metadata": {
+          "fromStatus": "pending",
+          "toStatus": "completed"
+        }
+      },
+      {
+        "id": "evt-003",
+        "type": "dispute_opened",
+        "description": "Dispute opened by customer",
+        "timestamp": "2025-12-28T18:00:00Z",
+        "metadata": {
+          "reason": "Service not as described"
+        }
+      },
+      {
+        "id": "evt-004",
+        "type": "note_added",
+        "description": "Internal note added",
+        "timestamp": "2025-12-29T10:00:00Z",
+        "metadata": {
+          "preview": "Customer contacted on Dec 29..."
+        }
+      }
+    ]
+  },
+  "filters": {
+    "statusOptions": [
+      { "value": "all", "label": "All Statuses" },
+      { "value": "pending", "label": "Pending" },
+      { "value": "completed", "label": "Completed" },
+      { "value": "failed", "label": "Failed" },
+      { "value": "disputed", "label": "Disputed" },
+      { "value": "refunded", "label": "Refunded" }
+    ],
+    "dateRangeOptions": [
+      { "value": "today", "label": "Today", "start": "2026-01-02", "end": "2026-01-02" },
+      { "value": "7days", "label": "Last 7 Days", "start": "2025-12-26", "end": "2026-01-02" },
+      { "value": "30days", "label": "Last 30 Days", "start": "2025-12-03", "end": "2026-01-02" },
+      { "value": "custom", "label": "Custom Range" }
+    ],
+    "methodOptions": [
+      { "value": "all", "label": "All Methods" },
+      { "value": "wise", "label": "Wise" },
+      { "value": "crypto", "label": "Coinbase Commerce" },
+      { "value": "ach", "label": "ACH Transfer" }
+    ]
+  }
+}

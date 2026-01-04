@@ -1,0 +1,267 @@
+{
+  "methodConfigs": {
+    "wise": {
+      "paymentMethodId": "wise",
+      "paymentMethodName": "Wise",
+      "estimatedTotalTime": "15 minutes",
+      "requirements": [
+        {
+          "id": "email-verified",
+          "label": "Verified email address",
+          "description": "Your email must be verified to connect external services",
+          "isCompleted": true
+        },
+        {
+          "id": "id-ready",
+          "label": "Government-issued ID",
+          "description": "Passport, driver's license, or national ID card",
+          "isCompleted": true
+        },
+        {
+          "id": "address-proof",
+          "label": "Proof of address",
+          "description": "Bank statement or utility bill from the last 3 months",
+          "isCompleted": false
+        }
+      ],
+      "steps": [
+        {
+          "id": "account-info",
+          "title": "Business Information",
+          "description": "Tell us about your business so we can set up your Wise account correctly.",
+          "type": "info",
+          "estimatedTime": "3 min",
+          "fields": [
+            {
+              "id": "businessName",
+              "type": "text",
+              "label": "Business Name",
+              "placeholder": "Your business or brand name",
+              "required": true
+            },
+            {
+              "id": "businessType",
+              "type": "select",
+              "label": "Business Type",
+              "required": true,
+              "options": [
+                { "value": "sole-proprietor", "label": "Sole Proprietor" },
+                { "value": "llc", "label": "LLC" },
+                { "value": "corporation", "label": "Corporation" },
+                { "value": "nonprofit", "label": "Nonprofit" }
+              ]
+            },
+            {
+              "id": "businessAddress",
+              "type": "textarea",
+              "label": "Business Address",
+              "placeholder": "Street address, city, state, ZIP",
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "wise-connect",
+          "title": "Connect Wise Account",
+          "description": "Log in to your Wise account to authorize CMC to send and receive on your behalf.",
+          "type": "external",
+          "externalUrl": "https://wise.com/oauth/authorize",
+          "externalService": "Wise",
+          "estimatedTime": "2 min"
+        },
+        {
+          "id": "verification",
+          "title": "Identity Verification",
+          "description": "Wise requires identity verification for business accounts. This usually takes 1-2 business days.",
+          "type": "verification",
+          "estimatedTime": "1-2 days"
+        },
+        {
+          "id": "preferences",
+          "title": "Payment Preferences",
+          "description": "Configure how you'd like to receive payments through Wise.",
+          "type": "config",
+          "estimatedTime": "2 min",
+          "fields": [
+            {
+              "id": "defaultCurrency",
+              "type": "select",
+              "label": "Default Currency",
+              "required": true,
+              "options": [
+                { "value": "USD", "label": "US Dollar (USD)" },
+                { "value": "EUR", "label": "Euro (EUR)" },
+                { "value": "GBP", "label": "British Pound (GBP)" },
+                { "value": "CAD", "label": "Canadian Dollar (CAD)" }
+              ]
+            },
+            {
+              "id": "autoConvert",
+              "type": "checkbox",
+              "label": "Auto-convert incoming payments to default currency",
+              "required": false,
+              "helpText": "Wise will automatically convert payments to your preferred currency"
+            },
+            {
+              "id": "notifyOnPayment",
+              "type": "checkbox",
+              "label": "Email me when I receive a payment",
+              "required": false
+            }
+          ]
+        },
+        {
+          "id": "test-connection",
+          "title": "Test Your Connection",
+          "description": "Let's make sure everything is working. We'll send a small test transaction to verify the setup.",
+          "type": "test",
+          "estimatedTime": "1 min"
+        }
+      ]
+    },
+    "stripe-connect": {
+      "paymentMethodId": "stripe-connect",
+      "paymentMethodName": "Stripe Connect",
+      "estimatedTotalTime": "30 minutes",
+      "requirements": [
+        {
+          "id": "email-verified",
+          "label": "Verified email address",
+          "isCompleted": true
+        },
+        {
+          "id": "business-license",
+          "label": "Business registration documents",
+          "isCompleted": true
+        },
+        {
+          "id": "tax-id",
+          "label": "Tax ID (EIN or SSN)",
+          "isCompleted": true
+        },
+        {
+          "id": "bank-account",
+          "label": "US bank account for payouts",
+          "isCompleted": true
+        }
+      ],
+      "steps": [
+        {
+          "id": "business-info",
+          "title": "Business Details",
+          "description": "Provide your business information for Stripe verification.",
+          "type": "info",
+          "estimatedTime": "5 min",
+          "fields": [
+            {
+              "id": "legalName",
+              "type": "text",
+              "label": "Legal Business Name",
+              "required": true
+            },
+            {
+              "id": "taxId",
+              "type": "text",
+              "label": "Tax ID (EIN)",
+              "placeholder": "XX-XXXXXXX",
+              "required": true,
+              "helpText": "Your Employer Identification Number"
+            },
+            {
+              "id": "website",
+              "type": "text",
+              "label": "Business Website",
+              "placeholder": "https://yoursite.com",
+              "required": false
+            }
+          ]
+        },
+        {
+          "id": "stripe-connect",
+          "title": "Connect Stripe Account",
+          "description": "Create or connect your Stripe account. You'll be redirected to Stripe's secure onboarding.",
+          "type": "external",
+          "externalUrl": "https://connect.stripe.com/oauth/authorize",
+          "externalService": "Stripe",
+          "estimatedTime": "10 min"
+        },
+        {
+          "id": "bank-setup",
+          "title": "Bank Account for Payouts",
+          "description": "Connect your bank account to receive payouts from Stripe.",
+          "type": "info",
+          "estimatedTime": "3 min",
+          "fields": [
+            {
+              "id": "routingNumber",
+              "type": "text",
+              "label": "Routing Number",
+              "placeholder": "XXXXXXXXX",
+              "required": true
+            },
+            {
+              "id": "accountNumber",
+              "type": "password",
+              "label": "Account Number",
+              "required": true
+            },
+            {
+              "id": "accountType",
+              "type": "select",
+              "label": "Account Type",
+              "required": true,
+              "options": [
+                { "value": "checking", "label": "Checking" },
+                { "value": "savings", "label": "Savings" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "test-connection",
+          "title": "Verify Connection",
+          "description": "We'll verify your Stripe connection is working correctly.",
+          "type": "test",
+          "estimatedTime": "1 min"
+        }
+      ]
+    }
+  },
+  "sampleWorkflows": [
+    {
+      "id": "wf-001",
+      "userId": "user-001",
+      "paymentMethodId": "wise",
+      "paymentMethodName": "Wise",
+      "status": "in-progress",
+      "currentStep": 2,
+      "totalSteps": 5,
+      "completedSteps": ["account-info", "wise-connect"],
+      "stepData": {
+        "account-info": {
+          "businessName": "Creative Studio Co",
+          "businessType": "sole-proprietor",
+          "businessAddress": "123 Main St, Austin, TX 78701"
+        }
+      },
+      "verificationStatus": "pending",
+      "startedAt": "2026-01-01T10:00:00Z",
+      "updatedAt": "2026-01-02T14:30:00Z"
+    },
+    {
+      "id": "wf-002",
+      "userId": "user-001",
+      "paymentMethodId": "crypto",
+      "paymentMethodName": "Coinbase Commerce",
+      "status": "completed",
+      "currentStep": 3,
+      "totalSteps": 3,
+      "completedSteps": ["wallet-connect", "preferences", "test-connection"],
+      "stepData": {},
+      "verificationStatus": "verified",
+      "startedAt": "2025-12-28T09:00:00Z",
+      "updatedAt": "2025-12-28T09:15:00Z",
+      "completedAt": "2025-12-28T09:15:00Z"
+    }
+  ]
+}

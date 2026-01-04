@@ -1,0 +1,246 @@
+{
+  "paymentMethods": [
+    {
+      "id": "wise",
+      "name": "Wise",
+      "description": "International money transfers with real exchange rates. Great for creators with international customers.",
+      "fees": [
+        {
+          "type": "percentage",
+          "percentage": 0.48,
+          "cap": 12,
+          "description": "0.48% with a maximum of $12 per transfer"
+        }
+      ],
+      "setupTime": "15 minutes",
+      "processingTime": "1-3 business days",
+      "minTransaction": 1,
+      "maxTransaction": 500000,
+      "supportedRegions": ["US", "EU", "UK", "APAC"],
+      "complianceLevel": "medium",
+      "requiresVerification": true,
+      "requirements": ["ID verification", "address verification"],
+      "tags": ["Fast Setup", "International", "Low Fees"],
+      "documentation": "https://wise.com/docs",
+      "pros": [
+        "Real exchange rates, no markup",
+        "Fast international transfers",
+        "Transparent fee structure",
+        "Multi-currency accounts available"
+      ],
+      "cons": [
+        "Requires identity verification",
+        "Not ideal for very high volume",
+        "May be blocked in certain countries"
+      ]
+    },
+    {
+      "id": "stripe-connect",
+      "name": "Stripe Connect",
+      "description": "Managed marketplace payments. For platforms connecting multiple payers and recipients.",
+      "fees": [
+        {
+          "type": "percentage",
+          "percentage": 2.9,
+          "amount": 0.30,
+          "description": "2.9% + $0.30 per transaction"
+        }
+      ],
+      "setupTime": "30 minutes",
+      "processingTime": "1-2 business days",
+      "minTransaction": 1,
+      "maxTransaction": 999999,
+      "supportedRegions": ["US", "EU", "UK"],
+      "complianceLevel": "high",
+      "requiresVerification": true,
+      "requirements": ["Business license", "Tax ID", "Bank account"],
+      "tags": ["Most Flexible", "Marketplace Ready"],
+      "documentation": "https://stripe.com/docs/connect",
+      "pros": [
+        "Highly flexible for marketplaces",
+        "Robust API and documentation",
+        "Excellent developer experience",
+        "Supports most industries"
+      ],
+      "cons": [
+        "Higher fees than alternatives",
+        "Strict approval process",
+        "Requires technical integration"
+      ]
+    },
+    {
+      "id": "paypal-business",
+      "name": "PayPal Business",
+      "description": "Traditional payment processor accepting cards and PayPal. Good for creators with mainstream appeal.",
+      "fees": [
+        {
+          "type": "percentage",
+          "percentage": 3.49,
+          "amount": 0.49,
+          "description": "3.49% + $0.49 per transaction"
+        }
+      ],
+      "setupTime": "20 minutes",
+      "processingTime": "1-3 business days",
+      "minTransaction": 0.01,
+      "maxTransaction": 100000,
+      "supportedRegions": ["US", "EU", "UK", "APAC"],
+      "complianceLevel": "high",
+      "requiresVerification": true,
+      "requirements": ["Business account", "Tax ID"],
+      "tags": ["Familiar", "Wide Support"],
+      "documentation": "https://developer.paypal.com/docs",
+      "pros": [
+        "Familiar to customers",
+        "Accepts major payment methods",
+        "Good for international",
+        "Established trust"
+      ],
+      "cons": [
+        "Higher fees than alternatives",
+        "Can be slow to process",
+        "Account holds are common"
+      ]
+    },
+    {
+      "id": "ach",
+      "name": "ACH / Bank Transfer",
+      "description": "Direct bank transfers. Lowest fees, best for US-based transactions.",
+      "fees": [
+        {
+          "type": "percentage",
+          "percentage": 0.8,
+          "cap": 5,
+          "description": "0.8% with a $5 maximum"
+        }
+      ],
+      "setupTime": "45 minutes",
+      "processingTime": "3-5 business days",
+      "minTransaction": 1,
+      "maxTransaction": 25000,
+      "supportedRegions": ["US"],
+      "complianceLevel": "low",
+      "requiresVerification": false,
+      "requirements": ["US bank account"],
+      "tags": ["Lowest Fees", "US Only"],
+      "documentation": "https://www.nacha.org",
+      "pros": [
+        "Lowest fees of any method",
+        "No setup requirements",
+        "Direct to bank account",
+        "Reliable and stable"
+      ],
+      "cons": [
+        "US-only",
+        "Slower processing",
+        "Requires customer bank details",
+        "Lower transaction limits"
+      ]
+    },
+    {
+      "id": "crypto",
+      "name": "Coinbase Commerce",
+      "description": "Accept cryptocurrency payments. For tech-savvy audiences and international transactions.",
+      "fees": [
+        {
+          "type": "percentage",
+          "percentage": 1,
+          "description": "1% settlement fee"
+        }
+      ],
+      "setupTime": "10 minutes",
+      "processingTime": "10-30 minutes",
+      "minTransaction": 1,
+      "maxTransaction": 999999,
+      "supportedRegions": ["US", "EU", "UK", "APAC"],
+      "complianceLevel": "medium",
+      "requiresVerification": true,
+      "requirements": ["Crypto wallet", "Business registration"],
+      "tags": ["Fastest", "International", "Tech-Forward"],
+      "documentation": "https://commerce.coinbase.com/docs",
+      "pros": [
+        "Instant settlement",
+        "Lowest fees",
+        "Global reach",
+        "Irreversible transactions"
+      ],
+      "cons": [
+        "Niche audience",
+        "Price volatility",
+        "Regulatory uncertainty",
+        "Tech barrier for customers"
+      ]
+    }
+  ],
+  "sampleUser": {
+    "id": "user-001",
+    "email": "creator@example.com",
+    "businessName": "Creative Studio Co",
+    "businessType": "creator",
+    "customerBase": "Digital content creators and designers, mostly US-based with growing EU audience",
+    "currentProcessor": "stripe",
+    "rejectionReason": "Account suspended due to insufficient transaction history"
+  },
+  "sampleQuestionnaire": {
+    "userId": "user-001",
+    "businessType": "creator",
+    "customerDescription": "Digital product buyers, mostly based in US and EU, ranging from students to professionals",
+    "monthlyVolume": 150,
+    "averageTransactionSize": 49.99,
+    "rejectionReasons": ["rejected", "high-fees"],
+    "customerRegions": ["US", "EU", "UK"],
+    "completedAt": "2026-01-02T10:30:00Z"
+  },
+  "sampleRecommendations": {
+    "id": "rec-001",
+    "userId": "user-001",
+    "recommendations": [
+      {
+        "paymentMethodId": "wise",
+        "rank": 1,
+        "confidenceScore": 92,
+        "reasoning": "Best fit for your international customer base with low fees and fast setup.",
+        "riskFactors": [],
+        "estimatedSetupTime": "15 minutes",
+        "estimatedMonthlyFees": 36.00
+      },
+      {
+        "paymentMethodId": "stripe-connect",
+        "rank": 2,
+        "confidenceScore": 85,
+        "reasoning": "If you want to create a marketplace or accept multiple payment methods, Stripe Connect offers flexibility.",
+        "riskFactors": ["Higher fees than Wise", "Requires technical integration"],
+        "estimatedSetupTime": "30 minutes",
+        "estimatedMonthlyFees": 217.50
+      },
+      {
+        "paymentMethodId": "crypto",
+        "rank": 3,
+        "confidenceScore": 68,
+        "reasoning": "Good option if your customer base includes crypto-native creators. Fast and cheap, but niche appeal.",
+        "riskFactors": ["Limited audience", "Price volatility", "Regulatory uncertainty"],
+        "estimatedSetupTime": "10 minutes",
+        "estimatedMonthlyFees": 75.00
+      },
+      {
+        "paymentMethodId": "paypal-business",
+        "rank": 4,
+        "confidenceScore": 62,
+        "reasoning": "Familiar to customers and accepts major payment methods, but higher fees than alternatives.",
+        "riskFactors": ["Higher fees", "Account holds possible", "Slower processing"],
+        "estimatedSetupTime": "20 minutes",
+        "estimatedMonthlyFees": 262.50
+      },
+      {
+        "paymentMethodId": "ach",
+        "rank": 5,
+        "confidenceScore": 45,
+        "reasoning": "Lowest fees, but limited to US transactions. Not ideal for your EU customer base.",
+        "riskFactors": ["US-only", "Slower processing", "Not suitable for international"],
+        "estimatedSetupTime": "45 minutes",
+        "estimatedMonthlyFees": 12.00
+      }
+    ],
+    "generatedAt": "2026-01-02T10:32:00Z"
+  }
+}

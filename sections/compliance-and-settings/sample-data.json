@@ -1,0 +1,335 @@
+{
+  "overview": {
+    "overallStatus": "action-needed",
+    "actionItemsCount": 3,
+    "pendingVerifications": 2,
+    "upcomingDeadlines": [
+      { "requirement": "Tax Form W-9", "deadline": "2025-02-15" },
+      { "requirement": "Business License Renewal", "deadline": "2025-03-01" }
+    ],
+    "methodCompliance": [
+      {
+        "paymentMethodId": "method-1",
+        "paymentMethodName": "Ko-fi",
+        "status": "compliant",
+        "completedCount": 3,
+        "totalCount": 3,
+        "requirements": []
+      },
+      {
+        "paymentMethodId": "method-2",
+        "paymentMethodName": "Buy Me a Coffee",
+        "status": "compliant",
+        "completedCount": 2,
+        "totalCount": 2,
+        "requirements": []
+      },
+      {
+        "paymentMethodId": "method-3",
+        "paymentMethodName": "Gumroad",
+        "status": "action-needed",
+        "completedCount": 2,
+        "totalCount": 4,
+        "requirements": [
+          {
+            "id": "req-1",
+            "title": "Tax Form W-9",
+            "description": "Required for US-based earnings over $600/year",
+            "category": "tax",
+            "isRequired": true,
+            "status": "pending",
+            "deadline": "2025-02-15",
+            "helpText": "Submit a completed W-9 form to enable payouts."
+          },
+          {
+            "id": "req-2",
+            "title": "Business Verification",
+            "description": "Verify your business registration",
+            "category": "business",
+            "isRequired": true,
+            "status": "pending",
+            "helpText": "Upload your business registration certificate."
+          }
+        ]
+      }
+    ]
+  },
+  "documents": [
+    {
+      "id": "doc-1",
+      "type": "Government ID",
+      "fileName": "drivers_license.pdf",
+      "uploadedAt": "2024-12-10T09:00:00Z",
+      "status": "verified",
+      "expiresAt": "2027-05-15"
+    },
+    {
+      "id": "doc-2",
+      "type": "Business License",
+      "fileName": "business_license_2024.pdf",
+      "uploadedAt": "2024-11-20T14:30:00Z",
+      "status": "expired",
+      "expiresAt": "2025-01-01"
+    },
+    {
+      "id": "doc-3",
+      "type": "Tax Form W-9",
+      "fileName": "w9_2024.pdf",
+      "uploadedAt": "2025-01-10T11:00:00Z",
+      "status": "pending"
+    }
+  ],
+  "securitySettings": {
+    "twoFactor": {
+      "isEnabled": true,
+      "method": "authenticator",
+      "backupCodesRemaining": 6,
+      "lastUpdated": "2024-11-15T10:00:00Z"
+    },
+    "sessions": [
+      {
+        "id": "sess-1",
+        "device": "MacBook Pro",
+        "browser": "Chrome 121",
+        "location": "San Francisco, CA",
+        "ipAddress": "192.168.1.100",
+        "lastActive": "2025-01-15T14:30:00Z",
+        "isCurrent": true
+      },
+      {
+        "id": "sess-2",
+        "device": "iPhone 15 Pro",
+        "browser": "Safari Mobile",
+        "location": "San Francisco, CA",
+        "ipAddress": "192.168.1.101",
+        "lastActive": "2025-01-14T09:15:00Z",
+        "isCurrent": false
+      },
+      {
+        "id": "sess-3",
+        "device": "Windows PC",
+        "browser": "Firefox 122",
+        "location": "Oakland, CA",
+        "ipAddress": "10.0.0.50",
+        "lastActive": "2025-01-10T18:45:00Z",
+        "isCurrent": false
+      }
+    ],
+    "apiKeys": [
+      {
+        "id": "key-1",
+        "name": "Production Integration",
+        "prefix": "cmc_live_abc12",
+        "createdAt": "2024-10-01T12:00:00Z",
+        "lastUsedAt": "2025-01-15T13:22:00Z",
+        "scopes": ["transactions:read", "transactions:write", "methods:read"]
+      },
+      {
+        "id": "key-2",
+        "name": "Analytics Dashboard",
+        "prefix": "cmc_live_xyz98",
+        "createdAt": "2024-12-15T08:00:00Z",
+        "lastUsedAt": "2025-01-15T12:00:00Z",
+        "scopes": ["analytics:read"]
+      }
+    ],
+    "recentEvents": [
+      {
+        "id": "evt-1",
+        "type": "login",
+        "description": "Successful login",
+        "ipAddress": "192.168.1.100",
+        "location": "San Francisco, CA",
+        "timestamp": "2025-01-15T14:30:00Z"
+      },
+      {
+        "id": "evt-2",
+        "type": "api_key_created",
+        "description": "New API key created: Analytics Dashboard",
+        "ipAddress": "192.168.1.100",
+        "location": "San Francisco, CA",
+        "timestamp": "2024-12-15T08:00:00Z"
+      },
+      {
+        "id": "evt-3",
+        "type": "2fa_enabled",
+        "description": "Two-factor authentication enabled via authenticator app",
+        "ipAddress": "192.168.1.100",
+        "location": "San Francisco, CA",
+        "timestamp": "2024-11-15T10:00:00Z"
+      }
+    ]
+  },
+  "teamMembers": [
+    {
+      "id": "member-1",
+      "email": "alex@creative.studio",
+      "name": "Alex Chen",
+      "role": "owner",
+      "status": "active",
+      "joinedAt": "2024-09-01T00:00:00Z",
+      "lastActiveAt": "2025-01-15T14:30:00Z"
+    },
+    {
+      "id": "member-2",
+      "email": "jordan@creative.studio",
+      "name": "Jordan Rivera",
+      "role": "admin",
+      "status": "active",
+      "joinedAt": "2024-10-15T00:00:00Z",
+      "lastActiveAt": "2025-01-14T16:00:00Z"
+    },
+    {
+      "id": "member-3",
+      "email": "sam@creative.studio",
+      "name": "Sam Taylor",
+      "role": "finance",
+      "status": "active",
+      "joinedAt": "2024-11-20T00:00:00Z",
+      "lastActiveAt": "2025-01-13T11:00:00Z"
+    }
+  ],
+  "teamInvites": [
+    {
+      "id": "invite-1",
+      "email": "casey@creative.studio",
+      "role": "viewer",
+      "status": "pending",
+      "invitedBy": "Alex Chen",
+      "invitedAt": "2025-01-10T09:00:00Z",
+      "expiresAt": "2025-01-17T09:00:00Z"
+    }
+  ],
+  "teamActivityLog": [
+    {
+      "id": "log-1",
+      "memberId": "member-1",
+      "memberName": "Alex Chen",
+      "action": "Updated security settings",
+      "timestamp": "2025-01-15T10:00:00Z"
+    },
+    {
+      "id": "log-2",
+      "memberId": "member-2",
+      "memberName": "Jordan Rivera",
+      "action": "Added new payment method",
+      "details": "Connected Gumroad",
+      "timestamp": "2025-01-14T14:30:00Z"
+    },
+    {
+      "id": "log-3",
+      "memberId": "member-3",
+      "memberName": "Sam Taylor",
+      "action": "Exported financial report",
+      "details": "Q4 2024 summary",
+      "timestamp": "2025-01-13T09:00:00Z"
+    }
+  ],
+  "webhookEndpoints": [
+    {
+      "id": "wh-1",
+      "url": "https://api.creative.studio/webhooks/cmc",
+      "description": "Production webhook for transaction events",
+      "events": ["transaction.completed", "transaction.failed", "refund.created"],
+      "status": "active",
+      "secret": "whsec_abc123...xyz789",
+      "createdAt": "2024-10-15T12:00:00Z",
+      "lastTriggeredAt": "2025-01-15T12:30:00Z",
+      "successRate": 99.2
+    },
+    {
+      "id": "wh-2",
+      "url": "https://slack.creative.studio/hooks/cmc-alerts",
+      "description": "Slack notifications for failures",
+      "events": ["transaction.failed", "method.disconnected", "compliance.action_needed"],
+      "status": "active",
+      "secret": "whsec_def456...uvw012",
+      "createdAt": "2024-11-01T09:00:00Z",
+      "lastTriggeredAt": "2025-01-12T08:15:00Z",
+      "successRate": 100
+    }
+  ],
+  "webhookDeliveries": [
+    {
+      "id": "del-1",
+      "endpointId": "wh-1",
+      "event": "transaction.completed",
+      "status": "success",
+      "statusCode": 200,
+      "responseTime": 145,
+      "timestamp": "2025-01-15T12:30:00Z"
+    },
+    {
+      "id": "del-2",
+      "endpointId": "wh-1",
+      "event": "transaction.completed",
+      "status": "success",
+      "statusCode": 200,
+      "responseTime": 132,
+      "timestamp": "2025-01-15T11:45:00Z"
+    },
+    {
+      "id": "del-3",
+      "endpointId": "wh-2",
+      "event": "compliance.action_needed",
+      "status": "success",
+      "statusCode": 200,
+      "responseTime": 89,
+      "timestamp": "2025-01-12T08:15:00Z"
+    }
+  ],
+  "notificationSettings": {
+    "categories": [
+      {
+        "id": "cat-transactions",
+        "name": "Transactions",
+        "description": "Payment received, failed, or refunded",
+        "channels": { "email": true, "push": true, "sms": false },
+        "frequency": "realtime"
+      },
+      {
+        "id": "cat-compliance",
+        "name": "Compliance",
+        "description": "Document verification and deadlines",
+        "channels": { "email": true, "push": true, "sms": true },
+        "frequency": "realtime"
+      },
+      {
+        "id": "cat-analytics",
+        "name": "Analytics Reports",
+        "description": "Weekly performance summaries",
+        "channels": { "email": true, "push": false, "sms": false },
+        "frequency": "weekly"
+      },
+      {
+        "id": "cat-security",
+        "name": "Security Alerts",
+        "description": "Login attempts and account changes",
+        "channels": { "email": true, "push": true, "sms": true },
+        "frequency": "realtime"
+      },
+      {
+        "id": "cat-team",
+        "name": "Team Activity",
+        "description": "Member invites and role changes",
+        "channels": { "email": true, "push": false, "sms": false },
+        "frequency": "daily"
+      }
+    ],
+    "quietHours": {
+      "enabled": true,
+      "startTime": "22:00",
+      "endTime": "08:00",
+      "timezone": "America/Los_Angeles"
+    },
+    "emailDigestTime": "09:00"
+  },
+  "accountSettings": {
+    "businessName": "Creative Studio",
+    "businessEmail": "billing@creative.studio",
+    "timezone": "America/Los_Angeles",
+    "currency": "USD",
+    "language": "en",
+    "dateFormat": "MM/DD/YYYY"
+  }
+}

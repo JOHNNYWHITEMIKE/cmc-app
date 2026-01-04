@@ -1,0 +1,212 @@
+{
+  "kpis": {
+    "totalRevenue": {
+      "value": 12450.00,
+      "previousValue": 10890.00,
+      "change": 14.3,
+      "changeDirection": "up",
+      "format": "currency"
+    },
+    "transactionCount": {
+      "value": 89,
+      "previousValue": 76,
+      "change": 17.1,
+      "changeDirection": "up",
+      "format": "number"
+    },
+    "successRate": {
+      "value": 96.5,
+      "previousValue": 94.2,
+      "change": 2.3,
+      "changeDirection": "up",
+      "format": "percentage"
+    },
+    "averageTransaction": {
+      "value": 139.89,
+      "previousValue": 143.29,
+      "change": -2.4,
+      "changeDirection": "down",
+      "format": "currency"
+    },
+    "activeMethodsCount": 3
+  },
+  "revenueTrend": {
+    "period": "30days",
+    "totalRevenue": 12450.00,
+    "averageDaily": 415.00,
+    "peakDay": {
+      "date": "2025-12-20",
+      "revenue": 1250.00
+    },
+    "data": [
+      { "date": "2025-12-04", "revenue": 320, "transactionCount": 3, "previousRevenue": 280 },
+      { "date": "2025-12-05", "revenue": 450, "transactionCount": 4, "previousRevenue": 390 },
+      { "date": "2025-12-06", "revenue": 280, "transactionCount": 2, "previousRevenue": 310 },
+      { "date": "2025-12-07", "revenue": 180, "transactionCount": 2, "previousRevenue": 150 },
+      { "date": "2025-12-08", "revenue": 520, "transactionCount": 4, "previousRevenue": 480 },
+      { "date": "2025-12-09", "revenue": 680, "transactionCount": 5, "previousRevenue": 420 },
+      { "date": "2025-12-10", "revenue": 390, "transactionCount": 3, "previousRevenue": 350 },
+      { "date": "2025-12-11", "revenue": 410, "transactionCount": 3, "previousRevenue": 380 },
+      { "date": "2025-12-12", "revenue": 550, "transactionCount": 4, "previousRevenue": 490 },
+      { "date": "2025-12-13", "revenue": 320, "transactionCount": 2, "previousRevenue": 280 },
+      { "date": "2025-12-14", "revenue": 190, "transactionCount": 2, "previousRevenue": 170 },
+      { "date": "2025-12-15", "revenue": 480, "transactionCount": 4, "previousRevenue": 440 },
+      { "date": "2025-12-16", "revenue": 620, "transactionCount": 5, "previousRevenue": 510 },
+      { "date": "2025-12-17", "revenue": 380, "transactionCount": 3, "previousRevenue": 360 },
+      { "date": "2025-12-18", "revenue": 450, "transactionCount": 4, "previousRevenue": 400 },
+      { "date": "2025-12-19", "revenue": 890, "transactionCount": 6, "previousRevenue": 720 },
+      { "date": "2025-12-20", "revenue": 1250, "transactionCount": 8, "previousRevenue": 980 },
+      { "date": "2025-12-21", "revenue": 340, "transactionCount": 3, "previousRevenue": 290 },
+      { "date": "2025-12-22", "revenue": 420, "transactionCount": 3, "previousRevenue": 380 },
+      { "date": "2025-12-23", "revenue": 580, "transactionCount": 4, "previousRevenue": 520 },
+      { "date": "2025-12-24", "revenue": 290, "transactionCount": 2, "previousRevenue": 250 },
+      { "date": "2025-12-25", "revenue": 120, "transactionCount": 1, "previousRevenue": 90 },
+      { "date": "2025-12-26", "revenue": 380, "transactionCount": 3, "previousRevenue": 340 },
+      { "date": "2025-12-27", "revenue": 520, "transactionCount": 4, "previousRevenue": 460 },
+      { "date": "2025-12-28", "revenue": 680, "transactionCount": 5, "previousRevenue": 590 },
+      { "date": "2025-12-29", "revenue": 450, "transactionCount": 3, "previousRevenue": 410 },
+      { "date": "2025-12-30", "revenue": 390, "transactionCount": 3, "previousRevenue": 350 },
+      { "date": "2025-12-31", "revenue": 280, "transactionCount": 2, "previousRevenue": 230 },
+      { "date": "2026-01-01", "revenue": 180, "transactionCount": 1, "previousRevenue": 150 },
+      { "date": "2026-01-02", "revenue": 460, "transactionCount": 4, "previousRevenue": 0 }
+    ]
+  },
+  "methodPerformance": {
+    "topPerformer": {
+      "byRevenue": "wise",
+      "bySuccessRate": "ach",
+      "byVolume": "wise"
+    },
+    "methods": [
+      {
+        "paymentMethodId": "wise",
+        "paymentMethodName": "Wise",
+        "transactionCount": 45,
+        "revenue": 6850.00,
+        "successRate": 97.8,
+        "failureRate": 2.2,
+        "averageTransactionSize": 152.22,
+        "totalFees": 68.50,
+        "netRevenue": 6781.50,
+        "customerCount": 32
+      },
+      {
+        "paymentMethodId": "crypto",
+        "paymentMethodName": "Coinbase Commerce",
+        "transactionCount": 28,
+        "revenue": 3920.00,
+        "successRate": 92.9,
+        "failureRate": 7.1,
+        "averageTransactionSize": 140.00,
+        "totalFees": 39.20,
+        "netRevenue": 3880.80,
+        "customerCount": 21
+      },
+      {
+        "paymentMethodId": "ach",
+        "paymentMethodName": "ACH Transfer",
+        "transactionCount": 16,
+        "revenue": 1680.00,
+        "successRate": 100.0,
+        "failureRate": 0,
+        "averageTransactionSize": 105.00,
+        "totalFees": 4.00,
+        "netRevenue": 1676.00,
+        "customerCount": 12
+      }
+    ]
+  },
+  "customerInsights": {
+    "paymentPreferences": [
+      { "paymentMethodId": "wise", "paymentMethodName": "Wise", "percentage": 50.6, "customerCount": 32 },
+      { "paymentMethodId": "crypto", "paymentMethodName": "Coinbase Commerce", "percentage": 31.5, "customerCount": 21 },
+      { "paymentMethodId": "ach", "paymentMethodName": "ACH Transfer", "percentage": 17.9, "customerCount": 12 }
+    ],
+    "segments": {
+      "newCustomers": {
+        "name": "New Customers",
+        "count": 28,
+        "percentage": 43.1,
+        "averageTransactionSize": 95.50,
+        "preferredMethod": "crypto"
+      },
+      "returningCustomers": {
+        "name": "Returning Customers",
+        "count": 37,
+        "percentage": 56.9,
+        "averageTransactionSize": 175.30,
+        "preferredMethod": "wise"
+      },
+      "highValue": {
+        "name": "High Value",
+        "count": 8,
+        "percentage": 12.3,
+        "averageTransactionSize": 450.00,
+        "preferredMethod": "wise"
+      }
+    },
+    "topRegions": [
+      { "region": "United States", "transactionCount": 42, "revenue": 5890 },
+      { "region": "United Kingdom", "transactionCount": 18, "revenue": 2340 },
+      { "region": "Germany", "transactionCount": 12, "revenue": 1680 },
+      { "region": "Canada", "transactionCount": 9, "revenue": 1250 },
+      { "region": "Australia", "transactionCount": 8, "revenue": 1290 }
+    ]
+  },
+  "recommendations": [
+    {
+      "id": "rec-001",
+      "type": "add-method",
+      "priority": "high",
+      "title": "Add PayPal to capture more customers",
+      "description": "Based on your customer demographics, adding PayPal could increase conversions by an estimated 15-20%.",
+      "impact": "+$1,800/month estimated",
+      "reasoning": "23% of your website visitors who don't complete payment have PayPal accounts. This is the #1 requested payment method in your customer feedback.",
+      "actionLabel": "Set up PayPal",
+      "actionUrl": "/setup/paypal",
+      "dismissable": true,
+      "createdAt": "2026-01-01T10:00:00Z"
+    },
+    {
+      "id": "rec-002",
+      "type": "optimize",
+      "priority": "medium",
+      "title": "Crypto fees are higher than average",
+      "description": "Your Coinbase Commerce fees are 1% higher than alternatives. Consider reviewing your plan or exploring other crypto options.",
+      "impact": "Save ~$40/month",
+      "reasoning": "At your current volume of $3,920/month in crypto, the 1% difference adds up. Strike or BTCPay offer lower rates for your volume tier.",
+      "actionLabel": "Compare options",
+      "dismissable": true,
+      "createdAt": "2025-12-28T14:00:00Z"
+    },
+    {
+      "id": "rec-003",
+      "type": "opportunity",
+      "priority": "medium",
+      "title": "Peak revenue days are Fridays",
+      "description": "Your highest revenue days are consistently Fridays. Consider timing promotions and launches for this day.",
+      "impact": "Maximize engagement",
+      "reasoning": "Over the past 30 days, Fridays averaged $720 in revenue vs $380 on other weekdays. Your audience is most active at end of week.",
+      "dismissable": true,
+      "createdAt": "2025-12-27T09:00:00Z"
+    },
+    {
+      "id": "rec-004",
+      "type": "alert",
+      "priority": "low",
+      "title": "Crypto success rate below target",
+      "description": "Your Coinbase Commerce success rate (92.9%) is below your 95% target. Most failures are due to customer wallet issues.",
+      "impact": "2 failed transactions this month",
+      "reasoning": "Common causes: expired payment windows, insufficient wallet balance. Consider adding clearer payment instructions.",
+      "dismissable": true,
+      "createdAt": "2025-12-26T11:00:00Z"
+    }
+  ],
+  "timeOptions": [
+    { "value": "today", "label": "Today" },
+    { "value": "7days", "label": "Last 7 Days" },
+    { "value": "30days", "label": "Last 30 Days" },
+    { "value": "90days", "label": "Last 90 Days" },
+    { "value": "custom", "label": "Custom Range" }
+  ]
+}
